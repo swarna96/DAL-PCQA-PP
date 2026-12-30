@@ -1,6 +1,5 @@
 # DAL-PCQA++
 
-# DAL-PCQA++
 
 ### A Multi-Task Benchmark for Distortion-Level and Language-Driven Point Cloud Quality Assessment
 
